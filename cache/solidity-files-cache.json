@@ -1,0 +1,43 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/workspaces/balancer-v2-oracle-poc/contracts/MaliciousAttacker.sol": {
+      "lastModificationDate": 1763775270882,
+      "contentHash": "74c234bd45c1e85f80bcf38cb8f3e648",
+      "sourceName": "contracts/MaliciousAttacker.sol",
+      "solcConfig": {
+        "version": "0.7.0",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 9999
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.7.0"
+      ],
+      "artifacts": [
+        "IERC20",
+        "IFlashLoanRecipient",
+        "IVault",
+        "MaliciousAttacker"
+      ]
+    }
+  }
+}
